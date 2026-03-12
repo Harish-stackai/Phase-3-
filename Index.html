@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Event Registration Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <script src="script.js"></script>
+    <header class="header">
+        <h1>Tech Innovation Workshop 2026</h1>
+        <p class="description">
+            This workshop is designed to introduce students and professionals to the latest
+            trends in technology, innovation, and web development. Join us to learn,
+            collaborate, and grow your skills.
+        </p>
+    </header>
+
+    <hr>
+
+    <section class="event-info">
+        <h2>Event Information</h2>
+        <ul>
+            <li><strong>Date:</strong> 25 March 2026</li>
+            <li><strong>Time:</strong> 10:00 AM – 4:00 PM</li>
+            <li><strong>Venue:</strong> City Convention Hall</li>
+            <li><strong>Organizer:</strong> Tech Community Club</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section class="form-section">
+        <h2>Event Registration Form</h2>
+
+        <form>
+
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label>Full Name:</label>
+                <input type="text" name="name">
+
+                <label>Email:</label>
+                <input type="email" name="email">
+
+                <label>Phone Number:</label>
+                <input type="tel" name="phone">
+
+                <label>Date of Birth:</label>
+                <input type="date" name="dob">
+
+                <label>Gender:</label>
+                <div class="radio-group">
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                    <input type="radio" name="gender"> Other
+                </div>
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Event Selection</legend>
+
+                <label>Select Event:</label>
+                <select name="event">
+                    <option>-- Select an Event --</option>
+                    <option>Web Development Workshop</option>
+                    <option>AI Basics Seminar</option>
+                    <option>Cyber Security Program</option>
+                </select>
+
+                <label>Mode of Participation:</label>
+                <div class="radio-group">
+                    <input type="radio" name="mode"> Online
+                    <input type="radio" name="mode"> Offline
+                </div>
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Additional Details</legend>
+
+                <label>College / Company Name:</label>
+                <input type="text" name="organization">
+
+                <label>Upload ID Proof:</label>
+                <input type="file">
+
+                <label>Comments / Expectations:</label>
+                <textarea rows="4"></textarea>
+
+            </fieldset>
+
+            <br>
+
+            <div class="declaration">
+                <input type="checkbox">
+                I confirm that the above details are correct.
+            </div>
+
+            <br>
+
+            <div class="buttons">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </div>
+
+        </form>
+    </section>
+
+    <hr>
+
+    <section class="participants">
+        <h2>Registered Participants</h2>
+
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Event</th>
+                <th>Mode</th>
+            </tr>
+
+            <tr>
+                <td>Rahul Sharma</td>
+                <td>rahul@email.com</td>
+                <td>9876543210</td>
+                <td>Web Development Workshop</td>
+                <td>Offline</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <hr>
+
+    <footer class="footer">
+        <p>Contact Email: support@techcommunity.com</p>
+        <p>Help Desk: +91 98765 43210</p>
+        <p>© 2026 Tech Community Club. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
